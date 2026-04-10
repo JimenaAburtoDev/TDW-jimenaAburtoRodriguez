@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Página Pro</title>
+
+    <link rel="stylesheet" href="/static/css/index.css">
+</head>
+
+<body class="bg-gray-100">
+
+<!-- NAVBAR -->
+<nav class="bg-blue-600 p-4 flex justify-between text-white">
+    <h1 class="font-bold text-xl">Mi Web</h1>
+
+    <div class="relative">
+        <button onclick="toggleMenu()" class="bg-blue-800 px-4 py-2 rounded">
+            Menú
+        </button>
+
+        <div id="menu" class="hidden absolute right-0 mt-2 bg-white text-black rounded shadow">
+            <a class="block px-4 py-2 hover:bg-gray-200">Inicio</a>
+            <a class="block px-4 py-2 hover:bg-gray-200">Servicios</a>
+            <a class="block px-4 py-2 hover:bg-gray-200">Contacto</a>
+        </div>
+    </div>
+</nav>
+
+<!-- CARRUSEL REAL -->
+<div class="max-w-4xl mx-auto mt-6 overflow-hidden relative">
+
+    <div id="carouselTrack" class="flex transition-transform duration-500">
+
+        <img src="/static/images/img1.jpg" class="w-full flex-shrink-0 h-64 object-cover">
+        <img src="/static/images/img2.jpg" class="w-full flex-shrink-0 h-64 object-cover">
+        <img src="/static/images/img3.png" class="w-full flex-shrink-0 h-64 object-cover">
+
+    </div>
+
+    <button onclick="prev()" 
+        class="absolute left-2 top-1/2 bg-black/60 text-white px-3 py-2 rounded-full">
+        ❮
+    </button>
+
+    <button onclick="next()" 
+        class="absolute right-2 top-1/2 bg-black/60 text-white px-3 py-2 rounded-full">
+        ❯
+    </button>
+
+</div>
+
+<!-- CARDS -->
+<div class="grid md:grid-cols-3 gap-6 p-6">
+
+    <div class="bg-white rounded shadow hover:scale-105 transition">
+        <img src="/static/images/img1.jpg" class="w-full h-40 object-cover">
+        <div class="p-4">
+            <h2 class="font-bold">Servicio 1</h2>
+            <p>Descripción</p>
+        </div>
+    </div>
+
+    <div class="bg-white rounded shadow hover:scale-105 transition">
+        <img src="/static/images/img2.jpg" class="w-full h-40 object-cover">
+        <div class="p-4">
+            <h2 class="font-bold">Servicio 2</h2>
+            <p>Descripción</p>
+        </div>
+    </div>
+
+    <div class="bg-white rounded shadow hover:scale-105 transition">
+        <img src="/static/images/img3.png" class="w-full h-40 object-cover">
+        <div class="p-4">
+            <h2 class="font-bold">Servicio 3</h2>
+            <p>Descripción</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white text-center p-4">
+    © 2026 Mi Página
+</footer>
+
+<!-- JS (IMPORTANTE AL FINAL) -->
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>
